@@ -1,0 +1,6 @@
+Filetype: Flipper JS Manifest
+Version: 1
+Name: XTC Calculator
+Author: AI Assistant
+Description: XTC校验码计算工具，支持ADB和自检模式
+Icon: Apps
